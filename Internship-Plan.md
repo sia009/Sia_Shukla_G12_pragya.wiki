@@ -1,4 +1,4 @@
-
+# iWoz – 15 Day Research Plan
 
 ## Research Method
 This research plan follows the **Three Pass Method**:
@@ -25,5 +25,21 @@ This research plan follows the **Three Pass Method**:
 | 13 | Third Pass | Extract key highlights, memorable moments, and impactful quotes from the biography. |
 | 14 | Third Pass | Prepare structured documentation including summaries, technical insights, and categorized findings. |
 | 15 | Final Review & Reflection | Write final reflections and connect learnings to coding, engineering, and technology interests. Compile the final research report. |
+
+---
+
+# Final Deliverables
+
+## 1. Research Documentation
+- Structured chapter summaries
+- Categorized research notes
+- Technical contribution analysis
+- Key highlights and observations
+
+## 2. Presentation
+- A presentation summarizing the biography, technical contributions, innovation strategies, and major learnings from *iWoz*.
+
+## 3. 2000-Word Essay
+- A detailed essay analyzing Steve Wozniak’s engineering mindset, contributions to computing, challenges faced, lessons learned through the biography, and personal reflections connecting insights from the book to interests in coding, engineering, innovation, and technology.
 
 ---
