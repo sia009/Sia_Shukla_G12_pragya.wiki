@@ -1,4 +1,4 @@
-# iWoz Research & Internship Objectives
+
 
 ## Research Topic
 Researching *iWoz* by Steve Wozniak
