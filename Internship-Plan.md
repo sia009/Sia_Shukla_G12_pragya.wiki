@@ -1,4 +1,4 @@
-# iWoz – 15 Day Research Plan
+
 
 ## Research Method
 This research plan follows the **Three Pass Method**:
