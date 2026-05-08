@@ -4,7 +4,7 @@
 |---|---|---|
 | First Pass Reading Completed | ✅ Completed | 06/05/26 |
 | Early Life Notes Completed | ✅ Completed | 07/05/26 |
-| School & Technical Interest Notes Completed | 🟨 In Progress |  |
+| School & Technical Interest Notes Completed | ✅ Completed | 08/05/26 |
 | College & Early Projects Analysis Completed | ⬜ Pending |  |
 | Apple Formation Research Completed | ⬜ Pending |  |
 | Apple I & Apple II Technical Analysis Completed | ⬜ Pending |  |
