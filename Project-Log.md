@@ -7,4 +7,7 @@
 ### 11:22 AM
 - Started note-taking for the college years analysis
 
+### 12:38 PM
+- Finished notes
+
 ---
