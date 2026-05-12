@@ -11,3 +11,8 @@
 - Finished notes
 
 ---
+
+## 12 May 2026
+
+### 10:02 AM
+- Started note-taking for the collaborations with Steve Jobs, and formation of Apple
