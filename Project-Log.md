@@ -18,8 +18,23 @@
 - Started note-taking for the collaborations with Steve Jobs, and formation of Apple
 
 ### 12:47 PM
-- Began re-reading passages for the secrets of the blue box
+- Began re-reading passages for the details of the blue box, as it was their first major collaboration
 - Noticed the connection between musical notes and the frequency tuning used for phone phreaking
 
 ### 1:30 PM
+- Finished notes alongside keeping in mind the financial struggles of forming Apple
+
+——
+
+## 14 May 2026
+
+### 10:56 AM
+- Started note-taking for the formation of Apple I and II
+
+### 12:50 PM
+- Began re-reading passages
+- Noted the design output, how Wozniak designed a circuit board to simplify the design as compared to other computers
+
+### 12:56 PM
+- Noted the increase in focus on practical use while designing Apple II
 - Finished notes
