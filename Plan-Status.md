@@ -8,8 +8,8 @@
 | College & Early Projects Analysis Completed | ✅ Completed | 11/05/26 |
 | Apple Formation Research Completed | ✅ Completed | 12/05/26 |
 | Apple I & Apple II Technical Analysis Completed | ✅ Completed | 14/05/26 |
-| Engineering & Design Philosophy Notes Completed | ⬜ Pending |  |
-| Business Growth & Challenges Analysis Completed | ⬜ Pending |  |
+| Engineering & Design Philosophy Notes Completed | ✅ Completed | 15/05/26 |
+| Business Growth & Challenges Analysis Completed | ✅ Completed | 17/05/26 |
 | Later Achievements & Reflections Completed | ⬜ Pending |  |
 | Notes Categorization Completed | ⬜ Pending |  |
 | Theme & Structure Analysis Completed | ⬜ Pending |  |
