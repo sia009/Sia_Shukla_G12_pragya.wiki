@@ -24,7 +24,7 @@
 ### 1:30 PM
 - Finished notes alongside keeping in mind the financial struggles of forming Apple
 
-——
+---
 
 ## 14 May 2026
 
@@ -39,7 +39,7 @@
 - Noted the increase in focus on practical use while designing Apple II
 - Finished notes
 
-——
+---
 
 ## 15 May 2026
 
@@ -57,9 +57,12 @@
 - Finished notes
 
 
-——
+---
 
 ## 17 May 2026
 
 ### 11:02 AM
 - Started notes on business growth and recognition
+
+### 12:15 PM
+- Finished notes
