@@ -38,3 +38,28 @@
 ### 12:56 PM
 - Noted the increase in focus on practical use while designing Apple II
 - Finished notes
+
+——
+
+## 15 May 2026
+
+### 11:15 AM
+- Started notes on engineering and design philosophy
+
+### 11:42 AM
+- Re-read earlier notes to take inputs
+- Noticed the constant aim to make computers smaller, and with as less number of chips as possible
+
+### 12:30 PM
+- Noticed how in his first Cream Soda computer, he used RAM instead of a magnetic core
+
+### 12:59 PM
+- Finished notes
+
+
+——
+
+## 17 May 2026
+
+### 11:02 AM
+- Started notes on business and growth philosophy
