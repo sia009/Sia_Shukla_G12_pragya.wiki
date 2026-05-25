@@ -113,7 +113,7 @@ Unable to log on due to illness
 ## 22 May 2026
 
 ### 11:51 AM
-- Finished remaining refining work and developed criteria for research revolving around design, sustainability, technical impact
+- Finished remaining refining work and developed criteria for analysis
 
 ### 1:23 PM
 - Finished with half of the criteria
