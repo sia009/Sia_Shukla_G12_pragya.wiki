@@ -113,7 +113,7 @@ Unable to log on due to illness
 ## 22 May 2026
 
 ### 11:51 AM
-- Finished remaining refining work and developed criteria for analysis
+- Finished remaining refining work and developed criteria for analysis using AI
 
 ### 1:23 PM
 - Finished with half of the criteria
@@ -126,7 +126,7 @@ Unable to log on due to illness
 - Continued work on research criteria
 
 ### 1:54 PM
-- Finished work on criteria
+- Finished work on criteria and used AI to do final evaluation
 
 ---
 
