@@ -26,6 +26,12 @@
 
 ---
 
+## 13 May 2026
+
+Unable to log on due to illness
+
+---
+
 ## 14 May 2026
 
 ### 10:56 AM
@@ -78,6 +84,24 @@
 - Finished categorizing notes based on different times of Wozniak’s life and pivotal moments
 
 ---
+
+## 20 May 2026
+
+Unable to log on due to illness
+
+---
+
+## 21 May 2026
+
+### 12:04 PM
+- Started refining notes based on deeper analysis in third pass
+
+### 1:23 PM
+- Finished refining 
+
+---
+
+## 22 May 2026
 
 
 
