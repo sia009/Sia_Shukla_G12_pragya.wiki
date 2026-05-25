@@ -10,8 +10,8 @@
 | Apple I & Apple II Technical Analysis Completed | ✅ Completed | 14/05/26 |
 | Engineering & Design Philosophy Notes Completed | ✅ Completed | 15/05/26 |
 | Business Growth & Challenges Analysis Completed | ✅ Completed | 18/05/26 |
-| Later Achievements & Reflections Completed | ✅ Completed | 19/05/26 |
-| Notes Categorization Completed | ✅ Completed | 20/05/26 |
+| Later Achievements & Reflections Completed | ✅ Completed | 18/05/26 |
+| Notes Categorization Completed | ✅ Completed | 19/05/26 |
 | Theme & Structure Analysis Completed | ✅ Completed | 22/05/26 |
 | Technical Impact Review Completed | 🟨 In Progress |  |
 | Key Highlights & Quotes Extraction Completed | ⬜ Pending |  |
