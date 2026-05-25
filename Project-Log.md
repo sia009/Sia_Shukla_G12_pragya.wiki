@@ -97,11 +97,30 @@ Unable to log on due to illness
 - Started refining notes based on deeper analysis in third pass
 
 ### 1:23 PM
-- Finished refining 
+- Finished refining most notes
 
 ---
 
 ## 22 May 2026
+
+### 11:51 AM
+- Finished remaining refining work and developed criteria for research revolving around design, sustainability, technical impact
+
+### 1:23 PM
+- Finished with half of the criteria
+
+---
+
+## 25 May 2026
+
+### 12:26 PM
+- Continued work on research criteria
+
+### 1:23 PM
+- Finished work on criteria
+
+---
+
 
 
 
