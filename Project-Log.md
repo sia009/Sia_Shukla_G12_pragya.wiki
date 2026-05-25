@@ -59,10 +59,25 @@
 
 ---
 
-## 17 May 2026
+## 18 May 2026
 
 ### 11:02 AM
 - Started notes on business growth and recognition
 
 ### 12:15 PM
 - Finished notes
+
+---
+
+## 19 May 2026
+
+### 10:05 AM
+- Started categorizing notes
+
+### 11:15 AM
+- Finished categorizing notes based on different times of Wozniak’s life and pivotal moments
+
+---
+
+
+
