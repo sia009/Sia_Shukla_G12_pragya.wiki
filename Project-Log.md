@@ -130,6 +130,23 @@ Unable to log on due to illness
 
 ---
 
+## 26 May 2026
+
+### 11:45 AM
+- Started noting key highlights and quotes from Woz
+
+### 12:24 PM
+- Started working on 2000 word essay and presentation using AI
+
+---
+
+## 27 May 2026
+
+### 10:54 AM
+- Continued and completed essay and presentation
+
+
+
 
 
 
