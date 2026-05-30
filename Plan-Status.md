@@ -18,7 +18,7 @@
 | Final Documentation Completed | 🟨 In Progress |  |
 | Presentation Prepared | ✅ Completed | 27/05/26 |
 | 2000-Word Essay Completed | ✅ Completed | 27/05/26 |
-| Final Review & Submission Completed | ⬜ Pending |  |
+| Final Review & Submission Completed | ✅ Completed | 30/05/26 |
 
 ---
 
